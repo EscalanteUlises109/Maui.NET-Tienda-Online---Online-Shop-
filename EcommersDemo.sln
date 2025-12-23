@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcommersDemo.Api", "EcommersDemo.Api\EcommersDemo.Api.csproj", "{8492C9DD-F055-4576-ACB2-C9C659BEC4AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoEcommerce.Library", "DemoEcommerce.Library\DemoEcommerce.Library.csproj", "{0B1CDE43-BF19-4100-B475-EF2B45635E43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8492C9DD-F055-4576-ACB2-C9C659BEC4AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8492C9DD-F055-4576-ACB2-C9C659BEC4AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8492C9DD-F055-4576-ACB2-C9C659BEC4AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8492C9DD-F055-4576-ACB2-C9C659BEC4AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B1CDE43-BF19-4100-B475-EF2B45635E43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B1CDE43-BF19-4100-B475-EF2B45635E43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B1CDE43-BF19-4100-B475-EF2B45635E43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B1CDE43-BF19-4100-B475-EF2B45635E43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0FC0AD67-750B-47D3-958F-856F667BA97C}
+	EndGlobalSection
+EndGlobal
